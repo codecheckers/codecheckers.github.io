@@ -42,6 +42,15 @@ To **stay in touch** with the project, follow us on social media at <img src="/i
 
 ## News
 
+### 2026-12 | CODECHECK workshop at CHR2027 🧑‍🏫
+
+A hands-on CODECHECK workshop will run at the Computational Humanities Research conference ([CHR2027](https://2027.computational-humanities-research.org/registration/)).
+Participants get basic training and guidelines on code review and check the code of a handful of papers.
+The workshop especially invites graduate students and early career researchers.
+It is organised by [Rebecca Sutton Koeser](https://orcid.org/0000-0002-8762-8057) (Princeton University), [Malte Vogl](https://orcid.org/0000-0002-2683-6610) (Berlin-Brandenburg Academy of Sciences) and Miguel Escobar Varela (National University of Singapore), with [Stephen J. Eglen](https://orcid.org/0000-0001-8607-8025) as presenter.
+To take part, select the workshop when you [register for CHR2027](https://2027.computational-humanities-research.org/registration/), or [nominate a paper](https://forms.gle/6EB7mHuqRLzNKkKj7) for checking.
+Read the full [announcement and call for participation](https://dh-tech.adho.org/2026/11/24/codecheck-workshop-at-chr2027/) on the DHTech blog.
+
 ### 2026-10 | Research project on what makes CODECHECKs fail 🔬
 
 The Dutch Research Council (NWO) funds a project in its programme "Research on open science" from September 2026 to September 2028 that builds on institutional CODECHECKs.
