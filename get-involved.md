@@ -18,8 +18,8 @@ A CODECHECK editor then adds you: you get an invitation to the CODECHECK organis
 
 You want to share the code underlying your research paper? **Congratulations** for the decision to practice Open Science and reproducible research!
 
-There are different ways for you to get involved, for example (a) submit a manuscript to a journal conducting CODECHECKs, (b) suggest a CODECHECK as part of your cover letter (see [this template for a **letter to the editor**](/guide/templates/letter-editor)), or (c) submit your workflow to the [community review process](/guide/community-workflow) right away if you have published a preprint.
-You can also combine (b) and (c) by sharing a draft or your work, or a preprint link, with a CODECHECK editor.
+There are different ways for you to get involved, for example (a) submit a manuscript to a journal conducting CODECHECKs, (b) suggest a CODECHECK as part of your cover letter (see [this template for a **letter to the editor**](/guide/templates/letter-editor)), or (c) submit your workflow to the [community review process](/guide/community-workflow) right away if your work is published, including as a preprint on a curated server (see [what we accept](#what-we-accept-for-community-codechecks)).
+You can also combine (b) and (c) by sharing the link to your published work with a CODECHECK editor.
 For (c), your first step is to [**propose a new CODECHECK**](#propose-a-new-codecheck) by opening an issue on the CODECHECK register - see the [author guide](/guide/community-workflow-author) for how to prepare your workflow.
 In the eventual publication, please be so kind to reference the CODECHECK certificate and possibly also the project in your manuscript using the citation provided at the end of this page.
 
@@ -37,13 +37,33 @@ The following snippet should work in Markdown:
 You know of a paper whose code and data should be codechecked - your own, one you are reviewing or editing, or one your institution supports?
 New CODECHECKs start with an issue on the [CODECHECK register](https://github.com/codecheckers/register/issues).
 From the issue templates, your situation likely best matches a [**new community CODECHECK**](https://github.com/codecheckers/register/issues/new?template=new-community-codecheck.md), i.e., for papers or preprints to be checked by a volunteer codechecker in the [community workflow](/guide/community-workflow).
+
+### What we accept for community CODECHECKs
+
+Community CODECHECKs are for **published works with public code and data**:
+
+- The work is **published**: a journal article, a conference paper, or a preprint.
+- A preprint must be on a **discipline-specific or curated preprint server**, or in a **Zenodo community with independent curation**.
+  A file that anybody can upload without independent curation does not qualify.
+  The independent CODECHECK initiative does not have the resources or the topic-specific expertise to screen submissions for even the basic soundness of the research, so we rely on the curation of a preprint server or community to do that.
+- Code and data are **public**.
+  Synthetic data, a subset, or data from a public repository are fine if they let a codechecker run the workflow.
+- The authors know about the request (see below).
+
+Requests outside these criteria may be closed by a CODECHECK editor.
+A journal or conference that runs its own CODECHECK process can agree on less strict requirements, for example private or protected access to sensitive data for the codechecker; see [As a journal, publisher, or conference](#as-a-journal-publisher-or-conference).
+
 <!--Because we use the issue and the connected metadata (title, labels) to manage our process, you are invited to use the [CODDECHECK Launch Pad](https://codecheck.org.uk/launch-pad/), a form that helps to fill in the required information.
 Note that for an unsolicited check you should leave the "Assign codecheckers" field empty and let the editors handle that - thanks!-->
 
-**Note**: The CODECHECK initiative is independent and driven by volunteers. This means that we have limited resources and it can take a while for us to respond to your proposal. Please understand that we may prioritise works based on our own experiences, the state of the work, existing collaborations, and available resources. For example, a published preprint or a privately shared PDF that is under submission at a journal we know both go a long way for us to better understand the state of a piece of research. Reach out to the [team](#as-a-curious-person-or-someone-with-a-question---get-in-touch) if you have any concerns about how your request is handled.
+**Note**: The CODECHECK initiative is independent and driven by volunteers.
+This means that we have limited resources and it can take a while for us to respond to your proposal.
+Please understand that we may prioritise works based on our own experiences, the state of the work, existing collaborations, and available resources.
+Please do not send an email to the team about specific checks: use the register issue, so that the process stays public and traceable, and wait for the editors to respond there.
+We do welcome conversations about project-level collaborations, e.g., with your journal, conference, or institution, see [get in touch](#as-a-curious-person-or-someone-with-a-question---get-in-touch).
 
 If you are proposing somebody else's paper, please talk to the authors first - a CODECHECK works best when the authors are on board and can answer the codechecker's questions.
-Not sure which template fits, or no GitHub account? [Get in touch](#as-a-curious-person-or-someone-with-a-question---get-in-touch) and we will open the issue with you.
+If none of the templates fits your situation, open a [discussion](https://github.com/orgs/codecheckers/discussions) instead.
 
 ## As a reviewer or editor
 

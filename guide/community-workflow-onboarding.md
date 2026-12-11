@@ -68,6 +68,7 @@ Others come from a collaboration with a journal or a conference.
 For example, CODECHECK is one of the evaluation services of the [Lifecycle Journal](https://lifecyclejournal.org/), where submissions are published as preprints, several services evaluate them publicly, and the authors decide which feedback to take up before they create the version of record.
 
 For such checks, you follow the same community workflow and start from the public preprint.
+A venue may have agreed with the authors on less strict openness requirements, e.g., private access to sensitive data; the editor tells you, and the certificate states what could not be shared.
 The authors may never have seen our [author guide](/guide/community-workflow-author), so don't be surprised by a sparse README;
 you and the CODECHECK editor pick up some of the authors' tasks, and the editor takes care of the metadata that the venue needs.
 

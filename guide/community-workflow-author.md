@@ -15,6 +15,8 @@ See also the [CODECHECK community workflow overview](/guide/community-workflow-o
 
 ### 1. Background
 
+For a community CODECHECK your work must be published and your code and data public, see the [criteria](/get-involved/#what-we-accept-for-community-codechecks).
+
 The author must provide a _[preproducible](https://doi.org/10.1038/d41586-018-05256-0) workflow_:
 all data and code files necessary to reproduce the results are provided in a way that allows fellow researchers to follow and execute the steps.
 Often this workflow includes the generation of key figures from the article based on data.
@@ -30,7 +32,8 @@ Any researcher, even if not familiar with the software stack, should be able to 
 Structured information about the computing environment, such as a _colophon_ or _reproducibility receipt_ are very helpful, see the [CODECHECK bundle guide](/guide/bundle).
 
 Common sense shall be applied to decide about the suitable amount of data and to handle big datasets, sensitive datasets with privacy concerns, and long execution times.
-For example, data may be deposited depending on community practices in remote repositories, synthetic data may be used, subsets or preprocessed data may be included, or protected access to information may be provided (e.g. cloud-based data enclaves).
+For example, data may be deposited depending on community practices in remote repositories, synthetic data may be used, or subsets or preprocessed data may be included.
+For a community CODECHECK, code and data must be public, so protected access to information (e.g., cloud-based data enclaves) is only an option in collaboration with a journal, conference or institution that agreed on it.
 
 ### 2. Requirements
 

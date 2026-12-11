@@ -187,6 +187,15 @@ The site is no longer only Markdown and templates: `assets/*.js` (homepage regis
 
 `.markdownlint.json` permits inline HTML (`div`, `span`, `iframe`, `details`, …) and disables MD013 (line length), MD041 (first-line heading), and MD026 (trailing punctuation in headings). Content files freely mix HTML into Markdown; keep to that style.
 
+<!-- Source: own rule, added 2026-12-11. -->
+
+Formatting rules for every edit to a `.md` file (also the issue templates in the register repository):
+
+- **Semantic linefeeds**: every sentence on its own line, also inside list items (continuation lines indented to the item's text) and HTML comments.
+- **Blank line before and after every heading.** The one exception is a kramdown attribute line (`{: #anchor}`) directly below its heading.
+- **Comma after "e.g." and "i.e."** (`e.g., like this`).
+- When touching a paragraph, bring all of it into this form; leave untouched text alone, so the diff stays small.
+
 ## Licensing
 
 <!-- own rule, updated 2026-11-27: website relicensed from CC BY-SA 4.0 to CC BY 4.0 -->

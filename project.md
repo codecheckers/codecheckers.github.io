@@ -42,7 +42,11 @@ The fact that such a check is conducted and the communication between codechecke
 1. <span class="principle">Open by default and transitional by disposition.</span>
    <details>
    <summary>More about this principle...</summary>
-   Unless there are strong reasons to the contrary (e.g., sensitive data on human subjects), all code and data, both from author and codechecker, will be made freely available when the certificate is published. Openness is not required for the paper itself, to accommodate journals in their transition to Open Access models. The code and data publication should follow community good practices. Ultimately we may find that CODECHECK activities are subsumed within peer review.
+   In community CODECHECKs, the authors' code and data must be freely available before the check starts, and the codechecker's materials are made freely available when the certificate is published.
+   Journals, conferences, and institutions that run CODECHECKs may agree on less strict requirements where there are strong reasons (e.g., sensitive data on human subjects), for example by giving the codechecker private or protected access to the data; the certificate then states what could not be shared.
+   Openness is not required for the paper itself, to accommodate journals in their transition to Open Access models.
+   The code and data publication should follow community good practices.
+   Ultimately we may find that CODECHECK activities are subsumed within peer review.
    </details>
 
 These basic principles ensure they are feasible to add in a scholarly communication process but still have a huge positive impact on the transparency and usefulness of the published material.

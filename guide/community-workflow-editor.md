@@ -22,7 +22,9 @@ When a new issue is assigned to a codecheck editor in the register, here are a f
 
 1. **First checks**
     - Briefly check the submitted repository - does the workflow look at all codecheckable?
-    - Ensure that a preprint is linked or a real manuscript is published within the repository, or that a reference to a journal submission is provided to which you have contacts.
+    - Check that the work meets the [criteria for community CODECHECKs](/get-involved/#what-we-accept-for-community-codechecks): published, a preprint only on a curated server, code and data public.
+      If not, you may close the issue.
+    - For a journal submission, ensure that a reference is provided to which you have contacts.
     - Make sure the author has completed the [required author tasks](/guide/community-workflow-author#2-requirements).
 1. **Manage CODECHECK workflow**
     - Assign the next available _Certificate identifier_ in `YYYY-NNN` format: it is one more than the highest identifier in the titles of [all issues on the register](https://github.com/codecheckers/register/issues?q=is%3Aissue), open and closed, which end with `| YYYY-NNN`.
