@@ -70,6 +70,15 @@ Some further tips:
         - Document the used computing environment, see [CODECHECK bundle guide](/guide/bundle).
         - Create a notebook as the basis for the certificate (see below), e.g. `codecheck.Rmd`.
         - Make the repository [Binder-ready](https://mybinder.readthedocs.io/); put all Binder-related files into `.binder/` directory to separate them from the author's content.
+    1. **Treat the repository as the workspace of the check**, not as an active git repository for software development.
+      Its purpose is to preserve the context of the check and to communicate and share it with the authors.
+      The repository should reflect the _current status of the check_:
+        - Commit output files, including intermediate files, generated `.tex` files, the rendered certificate (`codecheck.pdf`) and its source.
+          Commit them again whenever you re-run the workflow or re-render the certificate; there is no need to commit only once.
+        - A clean commit history is not a concern: commit often, with short messages, and do not squash or rewrite history.
+        - Avoiding non-text (binary) files is not a concern either; PDFs, images and data files may go in as they are.
+        - Changes the authors make in their own repository after you forked it are not pulled in continuously.
+          Pull them in only when you re-run the respective part of the workflow that they affect, so that the repository keeps matching the state that you checked and documented.
     1. **Write the CODECHECK certificate** and save it as a PDF file named **`codecheck.pdf`** in the check directory.
       The certificate should cover at least _WHO_ (you, but maybe with support from others?) checked _WHAT_, and _HOW_.
       There are not strict requirements on the form, but you're welcome to use one of our **templates**:
