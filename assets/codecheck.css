@@ -77,12 +77,6 @@ footer {
   font-size: 90%;
 }
 
-/* the global ol/ul max-width would make the footer lists 80%/60% wide and
-   left-aligned, which shifts their centred content off the column centre */
-#site-footer ul {
-  max-width: none;
-}
-
 /* The footer never goes three columns: at that width the columns are too
    narrow for the long handles and URLs. Two columns from md on (copyright
    and links side by side, description below), one column on phones. */
@@ -215,48 +209,21 @@ blockquote p:first-of-type {
   list-style: none;
   margin: 0;
   padding: 0;
-  /* override the global ul max-width so items use the full column width */
-  max-width: none;
 }
 
 #latest_checks ul li {
   margin: 0 0 0.8em 0;
 }
 
-/* opt-out of the global ol/ul max-width below, e.g. for lists in news items;
-   nested lists opt out too, else their 60% of 60% squeezes them to a third
-   of the column (example list on the community workflow overview) */
-.full-width,
-.full-width ul,
-.full-width ol {
-  max-width: none !important;
-}
-
 @media screen and (min-width: 400px) {
   body   {
     font-size: 1.2em;
-  }
-
-  ol {
-    max-width: 80%;
-  }
-
-  ul {
-    max-width: 80%;
   }
 }
 
 @media screen and (min-width: 1200px) {
   body   {
     font-size: 1.4em;
-  }
-
-  ol {
-    max-width: 60%;
-  }
-
-  ul {
-    max-width: 60%;
   }
 }
 

@@ -100,7 +100,6 @@ Some guidelines for working with an assistant on your submission:
   You remain responsible for your code and your results, and you should be able to answer the codechecker's questions about every part of the workflow.
 - **Check the result yourself.**
   Before you submit, run the workflow from scratch in a fresh environment, just as a codechecker would.
-{:.full-width}
 
 ## Learning from examples
 
@@ -129,7 +128,6 @@ The following practices and pitfalls are taken from the [selected examples](/gui
 - **Sharing sensitive data responsibly.**
   The authors obtained approval from their ethics committee to publish an anonymised dataset on Zenodo.
   See [2023-008](https://doi.org/10.17605/OSF.IO/AQGXR).
-{:.full-width}
 
 ### Common pitfalls
 
@@ -155,7 +153,6 @@ The following practices and pitfalls are taken from the [selected examples](/gui
   A README did not include the default login credentials of a web application, another was not updated after the materials changed, and one step needed about 24 GB of memory and crashed repeatedly on a machine with 16 GB.
   Document the expected run time and hardware requirements, such as memory or a GPU.
   See [2023-008](https://doi.org/10.17605/OSF.IO/AQGXR), [2024-012](https://doi.org/10.17605/OSF.IO/W42AD), [2024-008](https://doi.org/10.17605/OSF.IO/3NBJW).
-{:.full-width}
 
 ### More examples
 

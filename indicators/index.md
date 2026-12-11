@@ -20,7 +20,6 @@ The identified factors, or _failure modes_, can serve as targets for interventio
 - Institutional CODECHECKs at Amsterdam UMC and the TU Delft Digital Competence Centre - with a goal of about 60 checks during the project - possibly supplemented by retrospective checks and by community codecheckers.
 - A classification of the reported issues into the failure modes proposed by [Samuel et al. (2026)](https://doi.org/10.48550/arXiv.2605.13275) - failure during dependency setup, unavailable software components, unavailable data, and errors in the code - extended with missing code, missing output, and outputs that do not match the manuscript.
 - An analysis of whether reproducibility success can be predicted before a check, e.g., from a reproducibility readiness score, from the output of [MetaCheck](https://www.scienceverse.org/metacheck/), or from the indicators of the [Research Software Quality Kit (RSQKit)](https://doi.org/10.5281/zenodo.14923572).
-{:.full-width}
 
 ## Project team
 
@@ -28,13 +27,11 @@ The identified factors, or _failure modes_, can serve as targets for interventio
 - [Thomas Pronk](https://orcid.org/0000-0001-9334-7190), Research Data Management, Amsterdam UMC
 - [João Guimarães](/register/persons/0000-0002-6545-3102/), Library, Delft University of Technology
 - [Yasel Quintero](/register/persons/0009-0005-9240-7370/), ICT, Delft University of Technology
-{:.full-width}
 
 ## Outputs
 
 - Project proposal: <https://doi.org/10.5281/zenodo.22123712>
 - Poster presented at the TU Delft Open Science event, October 2026: <https://doi.org/10.5281/zenodo.23476687>
-{:.full-width}
 
 The certificates of the participating institutions are in the CODECHECK register: [Amsterdam UMC](/register/venues/institutions/aumc/) and [TU Delft DCC](/register/venues/institutions/tu_delft_dcc/).
 

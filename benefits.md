@@ -37,7 +37,6 @@ The process is guided by five core principles that are designed to be practical 
    The authors' code and data of a community CODECHECK must be openly available before the check starts; the codechecker's materials are made openly available with the certificate.
    Journals, conferences, and institutions may agree on less strict requirements where there are strong reasons to the contrary (e.g., sensitive data), for example private or protected access for the codechecker; the certificate then states what could not be shared.
    Importantly, this openness requirement applies to the computational materials, not the paper itself, so it is compatible with journals at any stage of the transition to Open Access.
-{:.full-width}
 
 A CODECHECK does *not* increase the overall workload for peer reviewers or the editorial team.
 The codechecker is a **separate role**, and the resulting certificate provides the editor with an additional, independent signal about the quality and transparency of the submission.

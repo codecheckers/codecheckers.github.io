@@ -111,4 +111,3 @@ The good practices and common pitfalls from the examples below are summarised in
     _Look at this for:_ a README that explains what each script needs and creates.
 - _Your scientific discipline here..._
   - **[Get involved!](/get-involved)**
-{:.full-width}

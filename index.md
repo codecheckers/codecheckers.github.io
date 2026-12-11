@@ -68,7 +68,6 @@ Examples:
 - [CODECHECK Certificate 2020-001](https://www.wikidata.org/wiki/Q116702174) - our very first certificate, reviewing [ShinyLearner](https://www.wikidata.org/wiki/Q91579802) in _GigaScience_.
 - [CODECHECK Certificate 2025-007](https://www.wikidata.org/wiki/Q141269712) - the kite wind tunnel measurements whose article [cites its certificate](#2026-09--codecheck-in-the-literature-).
 - [CODECHECK Certificate 2026-019](https://www.wikidata.org/wiki/Q141269763) - the _iScience_ article that lists its codecheck in the key resources table.
-{:.full-width}
 
 Each item carries extensive metadata from the register and we tried to establish many links between register, Wikidata, and other resources.
 Now the codechecks are part of a knowledge graph, so one can run queries beyond what our current infrastructure offers, e.g. every certificate next to the work it reviews, in [one query](https://query-scholarly.wikidata.org/#SELECT%20%3Fcertificate%20%3FcertificateLabel%20%3Fwork%20%3FworkLabel%20WHERE%20%7B%0A%20%20%3Fcertificate%20wdt%3AP13046%20wd%3AQ116740071%20%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20wdt%3AP6977%20%3Fwork%20.%0A%20%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22.%20%7D%0A%7D) (124 rows today - a work needs a DOI).
@@ -92,7 +91,6 @@ Two companion articles on leading-edge inflatable kites in [Wind Energy Science]
 
 - Poland, van Spronsen, Gaunaa, and Schmehl: _Wind tunnel load measurements of a leading-edge inflatable kite rigid-scale model_, <https://doi.org/10.5194/wes-11-911-2026>, citing [certificate 2025-007](/register/certs/2025-007/).
 - Poland, Fritz, and Schmehl: _Flow field analysis of a leading-edge inflatable kite rigid-scale model using stereoscopic particle image velocimetry_, <https://doi.org/10.5194/wes-11-1461-2026>, citing [certificate 2026-001](/register/certs/2026-001/).
-{:.full-width}
 
 Both checks were conducted by Josip Grguric and [Yasel Quintero](/register/persons/0009-0005-9240-7370/) of the TU Delft DCC - the same team that [presented their Reproducibility Check service at ACM REP '26](#2026-08--codecheck-talk-at-acm-rep-26-in-delft-).
 
@@ -111,7 +109,6 @@ Other authors write about CODECHECK without having been codechecked themselves:
 
 - López-Moreno, Dolores-Cuenca, and Kim discuss post-publication code verification in _Standardization of Post-Publication Code Verification by Journals is Possible with the Support of the Community_ (<https://arxiv.org/abs/2601.07189>) and describe CODECHECK as "a platform that encourages independent replication of computations of research articles", using [certificate 2025-022](/register/certs/2025-022/) as their example of what a certificate contains.
 - Zagrodzka, Adams, and Beckerman put CODECHECK in the company of some large names in _Research Technical Professionals as Catalysts in Advancing Open Science_ (<https://doi.org/10.12688/f1000research.177665.1>): they see "national and international open science initiatives that promote openness and shared standards such as UNESCO's Recommendation on Open Science, the UK Reproducibility Network, Center for Open Science, and community efforts like CodeCheck and FORRT".
-{:.full-width}
 
 We are happy to see codechecks turn into citable, referenced parts of the scholarly record - exactly what the certificate DOIs are for.
 If you know of further articles referencing a CODECHECK certificate or the project, please [tell us](mailto:team@cdchck.science)!
@@ -125,7 +122,6 @@ Four new pages let you explore the register from different angles:
 - 🧑‍🔬 **[People](/register/persons/)** - the **295 people** who have authored or checked a work, with their ORCID iDs, works authored, and checks conducted. Show your contributions!
 - 🏛️ **[Organisations](/register/organisations/)** - the **69 organisations** affiliated with a work or a check.
 - 📊 **[Statistics](/register/statistics/)** - an overview of the register as a whole (see screenshot): currently **132 certificates**, **13 venues**, and **66 codecheckers** are presented with interactive charts and their development over time, e.g., numbers of certificates, checks by publication platform, and venues by type.
-{:.full-width}
 
 [![Screenshot of the CODECHECK register statistics page](/img/register-statistics-page.png){:width="500"}](/register/statistics/)
 

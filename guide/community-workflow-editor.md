@@ -66,7 +66,6 @@ When a new issue is assigned to a codecheck editor in the register, here are a f
       then the link to the certificate landing page, e.g., `Here is the certificate landing page in the register: https://codecheck.org.uk/register/certs/YYYY-NNN/`.
       Close the issue, if the commit did not already do so; the labels stay as they are.
     - If a community check on a preprint is eventually mentioned in the published peer-reviewed article, you can update the reference DOI to the final paper, see [this example commit](https://github.com/codecheckers/leba-manuscript/commit/06e9a82da9a29a6edea1307ffbee050ee0a40cbb).
-{:.full-width}
 
 ## Automation with the Chekhov bot
 

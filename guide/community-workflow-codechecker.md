@@ -23,7 +23,6 @@ Now it's your turn.
 1. Summarize the process and outcomes in your certificate and upload it as PDF to your project; add edited files and intermediary as well as output files as you see fit; the certificate must at least contain the information on who checked what and how; the ambition should be to document for future self and other researchers; have a look at the available certificates.
 1. Deposit the certificate on Zenodo and **[submit it for review](https://help.zenodo.org/docs/share/submit-for-review/)** to the [CODECHECK community](https://zenodo.org/communities/codecheck/) - do not publish it yourself; a CODECHECK editor reviews the record and publishes it
 1. Notify the editor about the completion
-{:.full-width}
 
 ------
 
@@ -49,7 +48,6 @@ Some further tips:
 - Every CODECHECK is unique, just as the associated research article. If this guide feels like it doesn't work for your case, you are likely still on the right track.
 - Reach out to fellow codecheckers in the [public discussion forum](https://github.com/orgs/codecheckers/discussions) if you face any problems.
 - A familiarity with `make` is helpful to provide an easy entrypoint and build up useful code snippets for your CODECHECKs, see <https://book.the-turing-way.org/reproducible-research/make> and <https://swcarpentry.github.io/make-novice/reference>
-{:.full-width}
 
 ### CODECHECK steps
 
@@ -148,4 +146,3 @@ Some further tips:
     ```md
     [![CODECHECK](https://codecheck.org.uk/img/codeworks-badge.svg)](https://doi.org/10.5281/zenodo.NNNNNNN)
     ```
-{:.full-width}

@@ -23,7 +23,6 @@ Your CODECHECK editor is your partner in your first check and your go-to person 
 - Have you already been involved in a CODECHECK, as an author or as a codechecker?
   Your earlier certificates might already be in the [register](/register).
   If you have done reproducibility checks that are not in the register yet, let us know - we may be able to add them.
-{:.full-width}
 
 ### Roles
 
@@ -32,7 +31,6 @@ A CODECHECK involves three roles:
 - the **author** provides the workflow, i.e., code, data, and instructions ([author guide](/guide/community-workflow-author));
 - the **codechecker** runs the workflow following the author's instructions and writes the certificate ([codechecker guide](/guide/community-workflow-codechecker));
 - the **CODECHECK editor** assigns codecheckers, mentors them, gives feedback on the certificate, and looks after its publication and its integration into the register ([editor guide](/guide/community-workflow-editor)); the editor does not run the workflow a second time.
-{:.full-width}
 
 The codechecker complements the scientific peer reviewers with a specific task and a different kind of expertise.
 If you don't get many review requests yet, codechecking is also a good entry into peer review and scholarly communication.
@@ -87,7 +85,6 @@ you and the CODECHECK editor pick up some of the authors' tasks, and the editor 
    Your first email to the authors often goes out 10-20 minutes after you start, about a missing dependency, a hard-coded path, or files you can't match to the paper, e.g., three versions of a script and a folder named "final".
    If there are no step-by-step instructions at all, write to the authors right away and ask for them.
    This is often where a CODECHECK has its biggest effect: nobody asked the authors for these instructions before, and they are happy to write them.
-{:.full-width}
 
 ### Time horizons
 
@@ -101,7 +98,6 @@ There is no fixed time budget for a CODECHECK, but these numbers help to set exp
 - **The gray area of fixing things**: if a fix takes you about as long as writing the email about it, e.g., a single hard-coded path or an undocumented dependency, go ahead and record the change.
   If it would take you as long as it would take the authors, it is their job, not yours.
   Fixing things is fun, so when you notice you have been at it for ten minutes, remind yourself to write to the authors instead.
-{:.full-width}
 
 See also the [prerequisites](/guide/community-workflow-codechecker#prerequisites) in the codechecker guide.
 
@@ -127,7 +123,6 @@ Think of it as a reminder for your future self: what would you need to re-run th
 - The **outcomes**, i.e., the files from the manifest you recreated; ideally show the original and the reproduced figures or tables side by side.
 - **Recommendations** for the authors, e.g., to name or number the scripts so that the order of the steps is clear, to state the hardware they used and the expected execution time of each step, or to add a licence, because a repository without one can't legally be reused.
   You are the first person looking at the workflow from the outside, so your recommendations are valuable - but write them down instead of implementing them, and don't hold up the check over formatting or style.
-{:.full-width}
 
 Keep a **feedback list** and update it, don't delete from it:
 when the authors fix an item, strike it through and add "fixed by the authors".
@@ -189,7 +184,6 @@ So far, we have learned the following:
   Describe in the certificate how you used AI, and feel free to try things out - we are all still learning what works.
 - **A well-prepared workflow is easier to check - for humans and for AI.**
   Authors can use AI coding assistants to prepare their workflows, see [using AI coding assistants](/guide/community-workflow-author#using-ai-coding-assistants) in the author guide.
-{:.full-width}
 
 ## Relevant for institutional efforts
 
