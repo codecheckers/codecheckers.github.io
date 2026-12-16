@@ -48,10 +48,12 @@ In case of the metadata,  parts of the metadata will be provided by the codechec
 
 ### 3. Publication of workflow
 
-The required files and the workflow code and data are published in a dedicated self-contained repository in the [codecheckers organisation on GitHub](https://github.com/codecheckers/).
-This happens by [forking](https://help.github.com/en/github/getting-started-with-github/fork-a-repo) the authors repository, if one already exist.
-If the repository is on GitLab(.com), the [cdchck organisation on GitLab](https://gitlab.com/cdchck) can be used.
-After the CODECHECK, authors may transfer the improvements and certificate back to their own repository.
+Publish the required files together with the workflow code and data in a self-contained public repository of your own.
+This can be a project on [GitHub](https://github.com/) or [GitLab.com](https://gitlab.com/), a project on the GitLab instance of your institution, or a record in another institutional repository for data and code.
+Make sure that everybody can access and download the files without an account at your institution.
+You link to this repository when you [submit your work](#5-submission-to-codecheck).
+You do not need access to the CODECHECK organisations: before the certificate is registered, a CODECHECK editor or the codechecker makes a copy of your repository, e.g., by [forking](https://help.github.com/en/github/getting-started-with-github/fork-a-repo) or importing it, in the [codecheckers organisation on GitHub](https://github.com/codecheckers/) or the [cdchck group on GitLab](https://gitlab.com/cdchck).
+After the CODECHECK, you may transfer the improvements and the certificate back to your own repository.
 
 ### 4. Extras
 

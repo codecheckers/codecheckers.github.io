@@ -49,6 +49,8 @@ When a new issue is assigned to a codecheck editor in the register, here are a f
     - If the certificate is published on [ResearchEquals](https://www.researchequals.com/) instead, review everything _before_ the codechecker publishes the module:
       ResearchEquals modules cannot be edited after publication, not even their metadata, and the only remedy is a new version with a new DOI.
       Check especially that the DOI of the checked paper is added as a reference of the module, see the [codechecker guide](/guide/community-workflow-codechecker#codechecker-tasks---extended-version) for the full list.
+    - If the check is in a GitHub or GitLab repository, make sure that there is a copy of it in the [codecheckers organisation on GitHub](https://github.com/codecheckers/), the [cdchck group on GitLab](https://gitlab.com/cdchck), or an organisation of the venue.
+      Authors submit their own repository, but the register points to the copy; if neither you nor the codechecker made one yet, e.g., by forking, do it now.
     - Add the CODECHECK as a new row at the end of the [`register.csv`](https://github.com/codecheckers/register/blob/master/register.csv) file, with the columns `Certificate,Repository,Type,Venue,Issue,Wikidata` (see the [register README](https://github.com/codecheckers/register#editing-the-register) for all details):
         - `Certificate`: the identifier, e.g., `2026-001`;
         - `Repository`: where the `codecheck.yml` file is published, e.g., `github::codecheckers/Piccolo-2020`, `gitlab::cdchck/<name>`, or `zenodo::<record ID>`; append `|<path>` if the file is not in the repository root;
