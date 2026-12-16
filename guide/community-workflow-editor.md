@@ -55,7 +55,7 @@ When a new issue is assigned to a codecheck editor in the register, here are a f
         - `Certificate`: the identifier, e.g., `2026-001`;
         - `Repository`: where the `codecheck.yml` file is published, e.g., `github::codecheckers/Piccolo-2020`, `gitlab::cdchck/<name>`, or `zenodo::<record ID>`; append `|<path>` if the file is not in the repository root;
         - `Type`: `community`, `journal`, `conference`, or `institution`;
-        - `Venue`: a `name` from [`venues.csv`](https://github.com/codecheckers/register/blob/master/venues.csv), e.g., `codecheck` or `preprint` for community checks, or the journal's short name;
+        - `Venue`: a `name` from [`venues.csv`](https://github.com/codecheckers/register/blob/master/venues.csv), e.g., `codecheck` for community checks (also when the checked work is a preprint), or the short name of the journal;
         - `Issue`: the number of the register issue;
         - `Wikidata`: leave it empty, it is filled in when the certificate is exported to Wikidata.
     - A new venue needs a row in [`venues.csv`](https://github.com/codecheckers/register/blob/master/venues.csv) first (at least `name`, `longname`, and `label`), and a register issue label named after it, unless it is the only venue of its type.
