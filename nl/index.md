@@ -38,7 +38,7 @@ For updates, watch this space or follow us on the channels listed below!
   
 - **Our third workshop at Rotterdam was successfully concluded!!** Read about the event on social and behavioural on November 28th 2024 sciences in the [blog](/nl/workshop3.html).
 
-- **Read about our second workshop at UTwente** on September 26th 3034 focussing on geosciences on the [workshop page](/nl/workshop2.html).
+- **Read about our second workshop at UTwente** on September 26th 2024 focussing on geosciences on the [workshop page](/nl/workshop2.html).
 
 - **First CODECHECK-NL event at TU Delft successfully concluded!** Read about the event from May 30th 2024 on our [TUD workshop page](/nl/workshop1.html).
 
@@ -70,6 +70,6 @@ Daniel Nüst (TU Dresden, CODECHECK)
 
 ## Funding
 
-![NWO Logo](https://www.nwo.nl/themes/custom/nwo/assets/images/logo.svg?v=24)
+![NWO Logo](/img/nwo-logo.svg)
 
 The project was supported by the NWO Open Science Fund from March 2024 to February 2025, see [NWO project description page](https://www.nwo.nl/en/projects/osf232063).

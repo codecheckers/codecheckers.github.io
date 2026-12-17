@@ -37,6 +37,6 @@ The certificates of the participating institutions are in the CODECHECK register
 
 ## Funding
 
-![NWO Logo](https://www.nwo.nl/themes/custom/nwo/assets/images/logo.svg?v=24)
+![NWO Logo](/img/nwo-logo.svg)
 
 The project is supported by the NWO programme "Research on open science" from September 2026 to September 2028 through the project _Advancing reproducible research by assessing core software quality indicators in CODECHECK_ at Amsterdam UMC and TU Delft (file number 110.110.017, [grant](https://doi.org/10.61686/UDEAC59432)).

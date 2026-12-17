@@ -247,7 +247,7 @@ We are happy to announce a one-year grant from the Dutch Research Council (NWO) 
 The project is led by Frank Ostermann (University of Twente) with colleagues from Delft and Groningen.
 [Further details](/nl/).
 
-![NWO Logo](https://www.nwo.nl/themes/custom/nwo/assets/images/logo.svg?v=24)
+![NWO Logo](/img/nwo-logo.svg)
 
 ### 2023-09 | CODECHECK and TU Delft Hackathon 💻
 
@@ -299,7 +299,7 @@ The reproducibility reports, the AGILE conference's  are published on OSF at <ht
 
 Learn more about the Reproducible AGILE initiative at <https://reproducible-agile.github.io/>.
 
-[![Reproducible AGILE logo](https://github.com/reproducible-agile/reproducible-agile.github.io/blob/master/public/images/badge/AGILE-reproducible-badge.png?raw=true)](https://reproducible-agile.github.io/)
+[![Reproducible AGILE logo](/img/AGILE-reproducible-badge.png)](https://reproducible-agile.github.io/)
 
 ### 2022-04 | CODECHECK talks 💬
 
