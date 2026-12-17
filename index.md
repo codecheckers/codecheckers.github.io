@@ -42,6 +42,15 @@ To **stay in touch** with the project, follow us on social media at <img src="/i
 
 ## News
 
+### 2026-12 | CODECHECK is a partner in _Enabling FAIR for AI_ 🤖
+
+Shared research software and AI models are often hard to rerun, because documentation, dependencies, or instructions are incomplete.
+The project _Enabling FAIR for AI_, led by [4TU.ResearchData](https://data.4tu.nl/) with the Netherlands eScience Center, Nikhef, and the University of Twente, tackles this problem in the repositories where software and models are published.
+It develops a graded badge for transparency, reproducibility, and reusability, and a service that builds ready-to-run environments and checks for computational reproducibility.
+CODECHECK contributes its experience with community-driven checks, and CODECHECK experts will validate the workflow of the reproducibility service.
+The project is funded by Open Science NL from June 2026 to 2029 and will hold community workshops where you can help to shape and test the new services.
+Find out more on our [project page](/fair-for-ai/) and on the [project website](https://community.data.4tu.nl/collaborations/enabling-fair-for-ai/).
+
 ### 2026-12 | CODECHECK workshop at CHR2027 🧑‍🏫
 
 A hands-on CODECHECK workshop will run at the Computational Humanities Research conference ([CHR2027](https://2027.computational-humanities-research.org/registration/)).

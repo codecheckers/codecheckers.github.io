@@ -29,7 +29,7 @@ Stephen contributes his domain-specific expertise in computational neuroscience 
 
 <https://orcid.org/0000-0002-0024-5046> \| <https://nordholmen.net/>
 
-Daniel Nüst is a postdoctoral researcher and research software engineer with the [Chair of Geoinformatics](https://tu-dresden.de/bu/umwelt/geo/geoinformatik/die-professur?set_language=en), TU Dresden, and at the Institute for Geoinformatics ([ifgi](https://www.uni-muenster.de/Geoinformatics/en/)), University of Münster.
+Daniel Nüst is a postdoctoral researcher and research software engineer at the [GEOMAR Helmholtz Centre for Ocean Research Kiel](https://www.geomar.de/en/), in the Ocean Research Technology Centre (ORTC).
 He develops tools for open and reproducible geoscientific research and is a proponent for open scholarship and reproducibility in the projects [NFDI4Earth](https://nfdi4earth.de/), _Opening Reproducible Research_ ([o2r](https://o2r.info)), and [KOMET](https://projects.tib.eu/komet).
 He is also engaged in the Open Source and Open Science communities and has held workshops on Reproducible Research in [geosciences](https://vickysteeves.gitlab.io/repro-papers/), [GIScience](https://o2r.info/reproducible-agile/), and [digital humanities](https://zenodo.org/record/1299031).
 
@@ -126,3 +126,9 @@ CODECHECK is a member in the [German Reproducibility Network](https://reproducib
 [ReproHack](https://www.reprohack.org/) is our collaboration partner for events and education.
 
 [![ReproHack logo]({{ 'img/reprohack_logo.png' | relative_url }}){:width="200"}](https://www.reprohack.org/)
+
+<br />
+
+CODECHECK is a partner in the project [Enabling FAIR for AI](/fair-for-ai/), which adds a reproducibility badge and a reproducibility service to the repositories of 4TU.ResearchData and Nikhef (see also the [project website](https://community.data.4tu.nl/collaborations/enabling-fair-for-ai/)).
+
+[![4TU.ResearchData logo]({{ 'img/4TUResearchData-logo.png' | relative_url }}){:width="200"}](https://community.data.4tu.nl/collaborations/enabling-fair-for-ai/)
